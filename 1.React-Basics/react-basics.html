@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <!-- react is a external library to build the websites and mobiles app and react dom is used to handle the website -->
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+    <!-- babel is js compiler which translates another language in to javascript -->
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <!-- script tag is used to handle the js inside the html tag -->
+    <script type="text/babel">
+      //   examples of jsx
+      const button = <button>nothing</button>;
+      const para = <p>this is paragraphs</p>;
+
+      const div = (
+        <div>
+          <button>nothing</button>
+          <p>this is paragraph</p>
+        </div>
+      );
+      //   react setup code which finds the js-container class from the html code and renders(display) the content inside the html
+      const container = document.querySelector(".js-container");
+      // example to display text
+      //   ReactDOM.createRoot(container).render(
+      // "Welcome to SuperSimpleDev React Course"
+      //   );
+
+      //   example to render the jsx elements
+      //   ReactDOM.createRoot(container).render(button);
+      //   ReactDOM.createRoot(container).render(para);
+
+      //   example to render the multiple elements using div
+      ReactDOM.createRoot(container).render(div);
+    </script>
+  </body>
+</html>

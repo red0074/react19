@@ -1,0 +1,23 @@
+<!-- you buy 1 pack of socks per 10$ and 2 tshirts for $8 each. using js calculate the total cost of this order, save it in a variable named productCost and display in the console  -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+      const productCost = 1 * 10 + 2 * 8;
+      console.log(productCost);
+      const container = document.querySelector(".js-container");
+      ReactDOM.createRoot(container).render(
+        "Welcome to SuperSimpleDev React Course"
+      );
+    </script>
+  </body>
+</html>
